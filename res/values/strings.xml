@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">TapPocket</string>
+    <string name="lang">en</string>
+    <string name="try_it">Try it out</string>
+    <string name="tap_back">Tap the back of your phone</string>
+    <string name="bar_hint">Pull the handle so that your knocks just pass it.</string>
+    <string name="sensitivity">Sensitivity</string>
+    <string name="from_strength">Sensitivity: reacts from strength %d</string>
+    <string name="very_sensitive">Very sensitive</string>
+    <string name="less_sensitive">Not sensitive</string>
+    <string name="gap">Time between two taps</string>
+    <string name="gap_value">up to %d ms</string>
+    <string name="what">What should happen?</string>
+    <string name="pattern_hint">Patterns with a pause: wait briefly (a good half second), then keep tapping. If a pattern like “2× · Pause · 2×” is in use, “2×” reacts a little later.</string>
+    <string name="recent">Recently triggered</string>
+    <string name="show_all">Show all</string>
+    <string name="clear">Clear</string>
+    <string name="history">History</string>
+    <string name="close">Close</string>
+    <string name="clear_ask">Delete the whole history?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="nothing_yet">Nothing triggered yet.</string>
+    <string name="when">When should it react?</string>
+    <string name="screen_off">Only while the screen is off</string>
+    <string name="screen_off_note">Prevents triggering while you type</string>
+    <string name="vibrate">Vibrate briefly when recognized</string>
+    <string name="pause_music">Pause music during announcements</string>
+    <string name="pause_music_note">It continues afterwards. If off, the music only gets quieter.</string>
+    <string name="private_speech">Announce only through headphones</string>
+    <string name="private_speech_note">Without headphones, announcements stay silent</string>
+    <string name="battery_title">Battery setting</string>
+    <string name="battery_note">Allow the app to run in the background so that Android does not stop it in your pocket.</string>
+    <string name="allow">Allow</string>
+    <string name="language">Language</string>
+    <string name="language_system">System language</string>
+    <string name="strength">Strength %d of 100</string>
+    <string name="entry_strength">(strength %s)</string>
+    <string name="no_pattern">not a pattern</string>
+    <string name="still_off">(TapPocket is still off)</string>
+    <string name="running">TapPocket is on</string>
+    <string name="after_boot">Restarted: open the app once so that volume and pausing work.</string>
+    <string name="turn_off">Turn off</string>
+    <string name="channel">Tap detection</string>
+    <string name="say_battery">Battery at %d percent</string>
+    <string name="date_spoken">EEEE, MMMM d</string>
+    <string name="date_log">EEE, MMM d, HH:mm:ss</string>
+    <string-array name="actions">
+        <item>Nothing</item>
+        <item>Next song</item>
+        <item>Previous song</item>
+        <item>Music: pause / play</item>
+        <item>Announce the time</item>
+        <item>Announce time and date</item>
+        <item>Announce battery level</item>
+        <item>Volume up</item>
+        <item>Volume down</item>
+        <item>Flashlight on / off</item>
+    </string-array>
+    <string-array name="when_options">
+        <item>While music is playing (and 5 minutes after)</item>
+        <item>While headphones are connected</item>
+        <item>Always (uses the most battery)</item>
+    </string-array>
+</resources>

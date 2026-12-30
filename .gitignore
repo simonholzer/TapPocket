@@ -1,0 +1,9 @@
+build/
+tools/
+test/robo/target/
+test/robo/src/test/resources/
+*.jks
+signing.pass
+*.apk
+*.idsig
+test/robo/lib/

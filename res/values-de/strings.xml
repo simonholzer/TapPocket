@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lang">de</string>
+    <string name="try_it">Ausprobieren</string>
+    <string name="tap_back">Klopf auf die Rückseite</string>
+    <string name="bar_hint">Zieh den Griff so, dass dein Klopfen gerade darüber kommt.</string>
+    <string name="sensitivity">Empfindlichkeit</string>
+    <string name="from_strength">Empfindlichkeit: reagiert ab Stärke %d</string>
+    <string name="very_sensitive">Sehr empfindlich</string>
+    <string name="less_sensitive">Unempfindlich</string>
+    <string name="gap">Zeit zwischen zwei Klopfern</string>
+    <string name="gap_value">bis %d ms</string>
+    <string name="what">Was soll passieren?</string>
+    <string name="pattern_hint">Muster mit Pause: kurz warten (gut eine halbe Sekunde), dann weiterklopfen. Ist z. B. „2× · Pause · 2×“ belegt, reagiert „2×“ etwas später.</string>
+    <string name="recent">Zuletzt ausgelöst</string>
+    <string name="show_all">Alle anzeigen</string>
+    <string name="clear">Leeren</string>
+    <string name="history">Verlauf</string>
+    <string name="close">Schließen</string>
+    <string name="clear_ask">Den ganzen Verlauf löschen?</string>
+    <string name="delete">Löschen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="nothing_yet">Noch nichts ausgelöst.</string>
+    <string name="when">Wann soll es reagieren?</string>
+    <string name="screen_off">Nur bei ausgeschaltetem Display</string>
+    <string name="screen_off_note">Verhindert Auslösen beim Tippen und Schreiben</string>
+    <string name="vibrate">Kurz vibrieren, wenn erkannt</string>
+    <string name="pause_music">Musik beim Vorlesen pausieren</string>
+    <string name="pause_music_note">Läuft danach weiter. Ausgeschaltet wird sie nur leiser.</string>
+    <string name="private_speech">Nur in Kopfhörer vorlesen</string>
+    <string name="private_speech_note">Ohne Kopfhörer bleibt die Ansage stumm</string>
+    <string name="battery_title">Akku-Einstellung</string>
+    <string name="battery_note">Damit Android die App in der Tasche nicht beendet, erlaube ihr den Betrieb im Hintergrund.</string>
+    <string name="allow">Erlauben</string>
+    <string name="language">Sprache</string>
+    <string name="language_system">Systemsprache</string>
+    <string name="strength">Stärke %d von 100</string>
+    <string name="entry_strength">(Stärke %s)</string>
+    <string name="no_pattern">kein Muster</string>
+    <string name="still_off">(TapPocket ist noch ausgeschaltet)</string>
+    <string name="running">TapPocket ist eingeschaltet</string>
+    <string name="after_boot">Neu gestartet: App einmal öffnen, damit Lautstärke und Pausieren gehen.</string>
+    <string name="turn_off">Ausschalten</string>
+    <string name="channel">Klopf-Erkennung</string>
+    <string name="say_battery">Akku %d Prozent</string>
+    <string name="date_spoken">EEEE, d. MMMM</string>
+    <string name="date_log">EE d.M., HH:mm:ss</string>
+    <string-array name="actions">
+        <item>Nichts</item>
+        <item>Nächstes Lied</item>
+        <item>Voriges Lied</item>
+        <item>Musik: Pause / Weiter</item>
+        <item>Uhrzeit vorlesen</item>
+        <item>Uhrzeit und Datum vorlesen</item>
+        <item>Akkustand vorlesen</item>
+        <item>Lauter</item>
+        <item>Leiser</item>
+        <item>Taschenlampe an / aus</item>
+    </string-array>
+    <string-array name="when_options">
+        <item>Wenn Musik läuft (und 5 Minuten danach)</item>
+        <item>Wenn Kopfhörer verbunden sind</item>
+        <item>Immer (braucht am meisten Akku)</item>
+    </string-array>
+</resources>
